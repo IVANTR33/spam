@@ -1,7 +1,7 @@
 {
   "Spamming": {
-    "MinDelay": 1500,
-    "MaxDelay": 2000
+    "MinDelay": 1900,
+    "MaxDelay": 2200
   },
   "Logging": {
     "LogWebhook": ""
